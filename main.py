@@ -21,7 +21,7 @@ fig1 = px.line(df, x='date', y= 'total_vaccinations', color = 'location',
 fig1.update_layout(xaxis_title= 'Data', yaxis_title = 'Total de Vacinação')
 fig1.show()
 
-df_brie = df.query('location == "Brazil" or location == "India" or location == "United States"')
+df_brie = df.query('location == "BRAZIL" or location == "INDIA" or location == "UNITED STATES"')
 fig2 = px.pie(df_brie, values = 'people_fully_vaccinated', names = 'location',
               title = 'Comparativo de Vacinação Brasil, India e EUA')
 fig2.show()
